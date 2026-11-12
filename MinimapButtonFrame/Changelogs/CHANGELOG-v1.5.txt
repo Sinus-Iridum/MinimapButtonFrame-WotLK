@@ -1,0 +1,5 @@
+MinimapButtonFrame v1.5
+
+- Added - Setable Key Bindings.
+- Fixed - No more holes when buttons disappear.
+- Fixed - FuBar Plugin Error.

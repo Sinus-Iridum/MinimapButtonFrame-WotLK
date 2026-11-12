@@ -1,0 +1,8 @@
+MinimapButtonFrame v1.00.000
+
+- Glitched/blank icons: MBF 3.1.1 hides *every* texture using the OVERLAY layer when
+  it skins a captured minimap button.
+- Lag while dragging: MBF runs a repeating scan every 5 seconds.
+- Teleporting/jumping: the original SavePosition() converts between anchors using raw
+  width/height and, more dangerously, can change the frame anchor while retaining the
+  old relative anchor.

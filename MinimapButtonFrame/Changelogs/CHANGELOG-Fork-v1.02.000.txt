@@ -1,0 +1,3 @@
+MinimapButtonFrame v1.02.000
+
+- Backported mail icon handling and paused the periodic button scan during combat.

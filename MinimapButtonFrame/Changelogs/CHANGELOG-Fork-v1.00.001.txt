@@ -1,0 +1,5 @@
+MinimapButtonFrame v1.00.001
+
+- MBF’s dragged coordinates stay in MBF’s coordinate space.
+- Only UIParent’s dimensions are converted to MBF’s scale for anchor calculations.
+- The original dangerous mismatched-anchor behavior remains fixed.

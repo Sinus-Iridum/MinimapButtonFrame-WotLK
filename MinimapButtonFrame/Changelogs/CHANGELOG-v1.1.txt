@@ -1,0 +1,5 @@
+MinimapButtonFrame v1.1
+
+- Fixed - Some parent frames not hidden.
+- Fixed - Party Member Frames not protected.
+- Fixed - ZoomIn and ZoomOut Buttons were always collected.

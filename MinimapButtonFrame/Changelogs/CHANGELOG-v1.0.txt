@@ -1,0 +1,7 @@
+MinimapButtonFrame v1.0
+
+- Fixed - Blizz Buttons return to their places when the option to gather them is
+  unchecked.
+- To Add: Put your mouse over the button you want to add and type /mbf add.
+- To Remove a button from the frame: put your mouse over the button and type /mbf
+  remove.

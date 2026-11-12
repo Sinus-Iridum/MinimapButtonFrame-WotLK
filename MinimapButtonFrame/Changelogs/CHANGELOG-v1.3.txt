@@ -1,0 +1,5 @@
+MinimapButtonFrame v1.3
+
+- Added - Title Frame now contains the version number of MBF.
+- Fixed - Title Frame is the same color as the background.
+- Fixed - Many small potental Incompatabilities and code enhancements.

@@ -1,0 +1,6 @@
+MinimapButtonFrame v1.9
+
+- Added - Option to turn off the gray no mail icon.
+- Added - Right Clicking on the Drag button will now hide / show the main frame.
+- Fixed - All buttons should return to their original size, frameStrata and frameLevel
+  when removed.

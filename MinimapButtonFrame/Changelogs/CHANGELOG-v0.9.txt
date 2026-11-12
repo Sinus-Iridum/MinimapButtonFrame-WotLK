@@ -1,0 +1,5 @@
+MinimapButtonFrame v0.9
+
+- Added - an option to hide the frame background when the frame is locked.
+- Fixed - an Incompatibility with FishingBuddy.
+- Added - Tooltip to minimap icon.

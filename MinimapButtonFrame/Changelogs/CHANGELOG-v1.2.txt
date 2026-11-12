@@ -1,0 +1,5 @@
+MinimapButtonFrame v1.2
+
+- Added - Small Title Frame shown when unlocked for ease of dragging.
+- Fixed - Another FrameLevel Issue.
+- Fixed - RecipeRadar Incompatibility.

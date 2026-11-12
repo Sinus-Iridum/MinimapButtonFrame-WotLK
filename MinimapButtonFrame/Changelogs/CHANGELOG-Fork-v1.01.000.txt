@@ -1,0 +1,5 @@
+MinimapButtonFrame v1.01.000
+
+- Added Show Header When Locked.
+- Added Hide Title Text.
+- Removes the MBF 3.1.1 / MBF lettering while preserving the header itself.

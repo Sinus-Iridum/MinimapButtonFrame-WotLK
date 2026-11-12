@@ -1,0 +1,5 @@
+MinimapButtonFrame v1.7
+
+- Added - Redesigned Options Screen.
+- Added - Ability to hide most of the Blizzard Minimap Icons.
+- Fixed - Bigfoot Incompatability (Bigfoot is partially incompatable with MBF).

@@ -1,0 +1,6 @@
+MinimapButtonFrame v1.8
+
+- Added - Button to reset addon to defaults on the config screen.
+- Fixed - An Issue with the blizz buttons not reappearing when the button was
+  unclicked.
+- Fixed - Incompatibilites with:.

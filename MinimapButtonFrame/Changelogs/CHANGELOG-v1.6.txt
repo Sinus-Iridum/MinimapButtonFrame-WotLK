@@ -1,0 +1,7 @@
+MinimapButtonFrame v1.6
+
+- Added - Minimap Button will snap to the minimap when it gets close and roll around
+  it.
+- Fixed - Mail Icon now added to the frame with the rest of the blizzard minimap
+  buttons.
+- Fixed - Several small bugs.
